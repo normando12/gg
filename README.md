@@ -11,6 +11,10 @@ Cópia para publicar no **GitHub** e ligar à **Vercel** (site público).
 
 Cria um repositório novo e envia **o conteúdo desta pasta** como raiz do repo (ou faz `git init` aqui dentro e `git push`).
 
+## Gestor de pacotes
+
+Este projeto usa **`package-lock.json` (npm)** na Vercel. Não voltar a adicionar `pnpm-lock.yaml` (causa erro `ERR_PNPM_OUTDATED_LOCKFILE` no deploy).
+
 ## Vercel
 
 1. [vercel.com](https://vercel.com) → **Add New** → **Project** → importa o repositório.
